@@ -1,228 +1,80 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:075985,100:0284C7&height=180&section=header&text=Petra761&fontSize=45&fontColor=FFFFFF&fontAlignY=35" width="100%" />
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=26&pause=1000&color=38BDF8&background=00000000&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Herberth+%F0%9F%91%8B;Building+APIs+with+C%23+%26+.NET;Systems+Eng.+Student+%40+UPDS;Always+building+something+new" alt="Typing SVG" />
+<img src="./assets/hero.svg" width="100%" alt="herberth@petra761: backend developer working with C#, .NET, PostgreSQL, React and AI agents" />
 
 <br /><br />
 
-<a href="https://www.linkedin.com/in/herberth-mamani/">
-  <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=0284C7" alt="LinkedIn" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=Petra761&style=for-the-badge&color=0284C7&label=Visitas&labelColor=0F172A" alt="Views" />
+<a href="https://www.linkedin.com/in/herberth-mamani/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=0284C7" alt="LinkedIn" /></a>
+<img src="https://komarev.com/ghpvc/?username=Petra761&style=for-the-badge&color=0284C7&label=Profile+views&labelColor=0F172A" alt="Profile views" />
 
 </div>
 
 <br />
 
-### 👋 Sobre mí
+### About Me <img src="./assets/icons/about-me.gif" width="40" alt="" />
 
-¡Buenas! 👋 Soy Herberth, estudiante de **Ingeniería de Sistemas**
+<img align="right" src="./assets/lain.gif" width="190" alt="Lain at her computer, pixel art" />
 
-Si me preguntan qué me gusta, es desarrollar **backend**: aunque a veces no cuerre, lo saco adelante con **C#, .NET y PostgreSQL** para la base de datos. Ahora, si me piden hacer **frontend**, la verdad la paso mal, pero igual me pongo a ello con **React y Tailwind CSS** hasta que quede funcionando.
+Backend is my comfort zone: when something doesn't run at first, I keep digging until it does. Frontend is where I struggle the most, but I still push through until it works.
 
----
-
-### 🛠️ Stack Tecnológico
-
-<div align="center">
-
-| Categoría             | Herramientas                                                                |
-| :-------------------- | :-------------------------------------------------------------------------- |
-| **Backend & DB**      | ![Backend](https://skillicons.dev/icons?i=cs,dotnet,postgres&theme=dark)    |
-| **Frontend & Mobile** | ![Frontend](https://skillicons.dev/icons?i=react,ts,js,tailwind&theme=dark) |
-| **Entorno & Control** | ![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark) |
-
-</div>
+- Systems Engineering student at **UPDS**
+- I got into agent-driven development with OpenCode and GitHub Copilot; today Claude is my daily pair
+- Linux is my daily OS
 
 ---
 
-### 📌 Proyectos Destacados
+### Tech Stack
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/software-tools-dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/icons/software-tools-light.gif">
+  <img align="right" src="./assets/icons/software-tools-dark.gif" width="300" alt="" />
+</picture>
 
-<table>
-<tr>
+| Category                | Tools                                                                                                                                  |
+| :---------------------- | :------------------------------------------------------------------------------------------------------------------------------------- |
+| **Backend & Data**      | <img src="https://skillicons.dev/icons?i=cs,dotnet,postgres&theme=dark" alt="C#, .NET, PostgreSQL" />                                  |
+| **Frontend & Mobile**   | <img src="https://skillicons.dev/icons?i=react,ts,tailwind&theme=dark" alt="React, TypeScript, Tailwind CSS" />                        |
+| **AI Agents**           | <img src="./assets/icons/claude.svg" width="48" alt="Claude" /> <img src="./assets/icons/opencode.svg" width="48" alt="OpenCode" /> <img src="./assets/icons/copilot.svg" width="48" alt="GitHub Copilot" /> |
+| **Tools & Environment** | <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,linux,docker,md&theme=dark" alt="Git, GitHub, GitLab, VS Code, Linux, Docker, Markdown" /> |
 
-<td width="50%" align="center">
-
-<a href="https://github.com/Petra761/GorilaType">
-  <img
-    src="https://opengraph.githubassets.com/1/Petra761/GorilaType"
-    width="100%"
-    alt="GorilaType"
-  />
-</a>
-
-<h3>🦍 GorilaType</h3>
-
-<p>
-  Mi proyecto actual. Un sitio de typing inspirado en Monkeytype,
-  desarrollado mientras sigo mejorando arquitectura, UX y rendimiento.
-</p>
-
-<p>
-  <code>React</code>
-  <code>TypeScript</code>
-  <code>TailwindCSS</code>
-</p>
-
-<a href="https://github.com/Petra761/GorilaType">
-  <img src="https://img.shields.io/badge/Ver_repositorio-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-
-<td width="50%" align="center">
-
-<a href="https://github.com/Petra761/Hospital3erNivel_Farmacia">
-  <img
-    src="https://opengraph.githubassets.com/1/Petra761/Hospital3erNivel_Farmacia"
-    width="100%"
-    alt="Hospital 3er Nivel - Farmacia"
-  />
-</a>
-
-<h3>🏥 Hospital 3er Nivel - Farmacia</h3>
-
-<p>
-  Sistema de gestión de farmacia hospitalaria desarrollado
-  con arquitectura basada en servicios.
-</p>
-
-<p>
-  <code>.NET</code>
-  <code>React</code>
-  <code>PostgreSQL</code>
-  <code>TailwindCSS</code>
-</p>
-
-<a href="https://github.com/Petra761/Hospital3erNivel_Farmacia">
-  <img src="https://img.shields.io/badge/Ver_repositorio-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" align="center">
-
-<a href="https://github.com/Petra761/FoodSpot">
-  <img
-    src="https://opengraph.githubassets.com/1/Petra761/FoodSpot"
-    width="100%"
-    alt="FoodSpot"
-  />
-</a>
-
-<h3>🍔 FoodSpot</h3>
-
-<p>
-  Aplicación móvil para descubrir y guardar lugares de comida.
-  Uno de mis proyectos principales con React Native.
-</p>
-
-<p>
-  <code>React Native</code>
-  <code>TypeScript</code>
-  <code>Expo</code>
-</p>
-
-<a href="https://github.com/Petra761/FoodSpot">
-  <img src="https://img.shields.io/badge/Ver_repositorio-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-
-<td width="50%" align="center">
-
-<h3>🚧 ¿Qué sigue?</h3>
-
-<p>
-  Probablemente otro proyecto que empiece diciendo
-  <i>"este será sencillo"</i>.
-</p>
-
-</td>
-
-</tr>
-</table>
-
-</div>
+<br clear="right" />
 
 ---
 
-### 🐢 Filosofía
+### Philosophy
 
 <div align="center">
 
-<img src="./img/mutenRoshi.gif" width="340" alt="Maestro Roshi" />
+<img src="./img/mutenRoshi.gif" width="340" alt="Master Roshi" />
 
 <br /><br />
 
-> _"Hay que trabajar, hay que aprender, hay que comer, hay que descansar y también hay que jugar; esas son las bases del entrenamiento del Maestro Roshi para tener una buena condición."_  
-> — **Maestro Roshi** 🥋
+> _"Hay que trabajar, hay que aprender, hay que comer, hay que descansar y también hay que jugar; esas son las bases del entrenamiento del Maestro Roshi para tener una buena condición."_
+> — **Maestro Roshi**
 
 </div>
 
 ---
 
-### 📊 Actividad & Estadísticas
+### GitHub Stats <img src="./assets/icons/stats.gif" width="30" alt="" />
 
 <div align="center">
 
-  <!-- Snake Animation -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Petra761/Petra761/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Petra761/Petra761/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Petra761/Petra761/output/github-contribution-grid-snake.svg">
-  </picture>
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=Petra761&layout=compact&langs_count=8&locale=en&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&border_color=1E293B" height="190" alt="Top languages" />
+<img src="https://github-stats-extended.vercel.app/api?username=Petra761&show_icons=true&rank_icon=github&locale=en&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&ring_color=38BDF8&border_color=1E293B" height="190" alt="GitHub stats" />
 
 <br /><br />
 
-  <!-- GitHub Streak -->
-  <img src="https://streak-stats.demolab.com?user=Petra761&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakNum=FFFFFF&sideNums=E2E8F0&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8&stroke=1E293B&hide_border=false&border_radius=8" alt="Streak Stats" />
-
-<br /><br />
-
-  <!-- Activity Graph -->
-  <img src="https://activity-graph-two.vercel.app/graph?username=Petra761&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&area_color=0284C7&hide_border=true" width="100%" alt="Activity Graph" />
-
-<!--START_SECTION:waka-->
-**🐱 My GitHub Data** 
-
-> 📦 144.3 kB Used in GitHub's Storage 
- > 
-> 🏆 146 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 21 Public Repositories 
- > 
-> 🔑 6 Private Repositories 
- > 
-**I Mostly Code in C#** 
-
-```text
-C#                       16 repos            █████████████░░░░░░░░░░░░   53.33 % 
-TypeScript               9 repos             ████████░░░░░░░░░░░░░░░░░   30.00 % 
-CSS                      2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
-Python                   1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.33 % 
-PHP                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.33 % 
-```
-
-
-
-
- Last Updated on 01/11/2026 02:41:11 UTC
-<!--END_SECTION:waka-->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Petra761/Petra761/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Petra761/Petra761/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution grid snake animation" src="https://raw.githubusercontent.com/Petra761/Petra761/output/github-contribution-grid-snake.svg">
+</picture>
 
 </div>
+
 
 <br />
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:075985,100:0284C7&height=140&section=footer" width="100%" />
-</div>
+<img src="./assets/footer.svg" width="100%" alt="A pixel city at night, then a git graph where tuki, grapy and dentalcare branch out and merge: thanks for reading, see you in the next commit" />
