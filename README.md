@@ -21,15 +21,14 @@ Backend is my comfort zone: when something doesn't run at first, I keep digging 
 - I got into agent-driven development with OpenCode and GitHub Copilot; today Claude is my daily pair
 - Linux is my daily OS
 
+<br clear="right" />
+
 ---
 
-### Tech Stack
+### Tech Stack <img src="./assets/icons/stack-dark.gif#gh-dark-mode-only" width="40" alt="" /><img src="./assets/icons/stack-light.gif#gh-light-mode-only" width="40" alt="" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/software-tools-dark.gif">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/icons/software-tools-light.gif">
-  <img align="right" src="./assets/icons/software-tools-dark.gif" width="300" alt="" />
-</picture>
+<img align="right" src="./assets/icons/software-tools-dark.gif#gh-dark-mode-only" width="240" alt="" />
+<img align="right" src="./assets/icons/software-tools-light.gif#gh-light-mode-only" width="240" alt="" />
 
 | Category                | Tools                                                                                                                                  |
 | :---------------------- | :------------------------------------------------------------------------------------------------------------------------------------- |
