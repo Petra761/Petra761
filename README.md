@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="herberth@petra761: backend developer working with C#, .NET, PostgreSQL, React and AI agents" />
+<img src="./assets/hero.svg" width="100%" alt="herberth@petra761: full stack developer working with C#, .NET, PostgreSQL, React and AI agents" />
 
 <br /><br />
 
@@ -15,7 +15,7 @@
 
 <img align="right" src="./assets/lain.gif" width="190" alt="Lain at her computer, pixel art" />
 
-I'm a backend-focused developer who can take a feature from the database to the interface. When something doesn't work at first, I keep digging until I understand why and get it running.
+I'm a full stack developer who takes a feature from the database to the interface. When something doesn't work at first, I keep digging until I understand why and get it running.
 
 - Open to **freelance projects**: APIs, databases and web applications
 - Systems Engineering student at **UPDS**
@@ -77,4 +77,4 @@ I'm a backend-focused developer who can take a feature from the database to the 
 
 <br />
 
-<img src="./assets/footer.svg" width="100%" alt="A pixel city at night, then a git graph where tuki, grapy and dentalcare branch out and merge: thanks for reading, see you in the next commit" />
+<img src="./assets/footer.svg" width="100%" alt="A pixel city at night, then a git graph where my latest repos branch out and merge: thanks for reading, see you in the next commit" />

@@ -15,13 +15,13 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # ---------------------------------------------------------------- CONTENT
 TITLE = "herberth@petra761:~"
-TAG = "[backend]"
+TAG = "[full stack]"
 NAME = "HERBERTH"
-SUBTITLE = "api · data · agents · docs"
+SUBTITLE = "api · web · data · agents · docs"
 FOOTER_TEXT = "thanks for reading · see you in the next commit"
 LINES = [  # typed one after another
-    "building apis with c#, .net and postgresql",
-    "shipping tuki, grapy and dentalcare",
+    "building with c#, .net, postgresql and react",
+    "shipping tuki, rebloom and grapy",
     "pairing with ai agents on every project",
     "documenting everything i build",
 ]
@@ -160,7 +160,7 @@ text{{font-family:JBM,ui-monospace,monospace;font-size:{FS}px;white-space:pre}}
 .wipe{{display:none}}.pop,.px,.row,.cur{{opacity:1;animation:none}}.bob,.shadow,.glow,.spark{{animation:none}}}}
 """
     out.append(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
-               f'role="img" aria-label="Herberth (Petra761): backend developer working with C#, .NET, '
+               f'role="img" aria-label="Herberth (Petra761): full stack developer working with C#, .NET, '
                f'PostgreSQL, React and AI agents">')
     out.append(f"<style>{css}</style>")
 
