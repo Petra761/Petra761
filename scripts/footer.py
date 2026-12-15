@@ -176,12 +176,6 @@ def graph(repos, rng):
     def pop_kf(name, start):
         return f"@keyframes {name}{{0%,{pct(start)}{{opacity:0}}{pct(start + 0.3)},100%{{opacity:1}}}}"
 
-    main_len = MAIN_X1 - MAIN_X0
-    out.append(f'<path class="draw" d="M{MAIN_X0} {MAIN_Y} H{MAIN_X1}" stroke="{ACC}" stroke-width="4" '
-               f'stroke-linecap="round" fill="none" stroke-dasharray="{main_len}" stroke-dashoffset="{main_len}" '
-               f'style="animation-name:draw-main"/>')
-    kfs.append(draw_kf("draw-main", t0, 2.4, main_len))
-
     branches = plan_branches(repos, rng)
     main_nodes = {MAIN_X0}
     t = t0 + 0.6
@@ -207,6 +201,12 @@ def graph(repos, rng):
                        f'fill="{b["colour"]}">{escape(b["name"])}</text>')
         main_nodes.add(b["merge"])
         t += rng.uniform(0.45, 0.8)  # overlapping starts: less tidy than one by one
+    # main goes after the branches so it is painted on top of them
+    main_len = MAIN_X1 - MAIN_X0
+    out.append(f'<path class="draw" d="M{MAIN_X0} {MAIN_Y} H{MAIN_X1}" stroke="{ACC}" stroke-width="4" '
+               f'stroke-linecap="round" fill="none" stroke-dasharray="{main_len}" stroke-dashoffset="{main_len}" '
+               f'style="animation-name:draw-main"/>')
+    kfs.append(draw_kf("draw-main", t0, 2.4, main_len))
     for k, cx in enumerate(sorted(main_nodes)):
         out.append(f'<circle class="node n-main" cx="{cx}" cy="{MAIN_Y}" r="6" fill="{NODE_FILL}" '
                    f'stroke="{ACC}" stroke-width="3"/>')
