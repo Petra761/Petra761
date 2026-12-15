@@ -15,10 +15,11 @@
 
 <img align="right" src="./assets/lain.gif" width="190" alt="Lain at her computer, pixel art" />
 
-Backend is my comfort zone: when something doesn't run at first, I keep digging until it does. Frontend is where I struggle the most, but I still push through until it works.
+I'm a backend-focused developer who can take a feature from the database to the interface. When something doesn't work at first, I keep digging until I understand why and get it running.
 
+- Open to **freelance projects**: APIs, databases and web applications
 - Systems Engineering student at **UPDS**
-- I got into agent-driven development with OpenCode and GitHub Copilot; today Claude is my daily pair
+- I build with AI agents as part of my workflow, with Claude as my daily pair
 - Linux is my daily OS
 
 <br clear="right" />
